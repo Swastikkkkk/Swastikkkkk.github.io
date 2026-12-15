@@ -133,7 +133,7 @@ export const projects = [
     year: '2026',
     built: { label: 'Side project', note: 'Started as H&M sale filters, now flights only' },
     motif: 'wave',
-    img: '/work/rackr.png',
+    img: '/work/rackr.jpg',
     desc: 'Ask for the cheapest flight in plain words, by typing or by voice. Rackr checks every day across the months you pick and lists the cheapest dates.',
     engineering:
       'A Manifest V3 extension with a month-by-month price strip. Searches are parsed from plain language (“Delhi se Goa sabse sasta”) into routes, date ranges and price limits, then each day is checked and the cheapest dates are listed. Tapping a date opens Skyscanner’s live search for it. Presets are saved locally, and nothing is sent to a server.',
@@ -146,7 +146,7 @@ export const projects = [
 export const more = [
   { name: 'SelfGraph Finance', img: '/work/selfgraph-finance.jpg',desc: 'Research SEC filings with a graph you can check. Every number links to the filing page it came from.', href: 'https://selfgraph-finance.vercel.app' },
   { name: 'ChatSnitch', img: '/work/chatsnitch.jpg',desc: 'Shows which of your Chrome extensions can read your ChatGPT, Claude and Gemini chats.', href: 'https://chatsnitch.vercel.app' },
-  { name: 'Toss', img: '/work/toss.png',desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
+  { name: 'Toss', img: '/work/toss.jpg',desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
   { name: 'Voiceback', desc: 'Mouth words without sound and your own voice comes out on the call. Runs on one laptop.', href: 'https://github.com/Swastikkkkk/voiceback' },
   { name: 'SelfGraph', desc: 'Fork of HydraDB’s SDK that turns unstructured text into a versioned knowledge graph.', href: 'https://github.com/Swastikkkkk/selfgraph' },
   { name: 'DisasterAR', desc: 'Offline AR evacuation that routes around hazards.', href: 'https://github.com/Swastikkkkk/disasterevac' },
