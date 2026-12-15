@@ -256,8 +256,23 @@ function Case({ p }) {
   )
 }
 
+const FEATURED = ['NoBars', 'ExplAInr', 'JalNetra']
+const HIDDEN = ['PrepNinja', 'ChatSnitch', 'Voiceback', 'DisasterAR']
+const featured = FEATURED.map((n) => projects.find((p) => p.name === n))
+const toTile = (x, meta) => ({ name: x.name, img: x.img, href: x.live || x.href || x.code, desc: x.desc, meta })
+const allTiles = [
+  ...projects.filter((p) => !FEATURED.includes(p.name)).map((p) => toTile(p, `${p.kind} · ${p.year}`)),
+  ...more.map((m) => toTile(m, 'Also built')),
+]
+const ossMerged = oss
+  .map((o) => ({ ...o, prs: o.prs.filter((p) => p.state === 'merged') }))
+  .filter((o) => o.prs.length)
+const mergedCount = ossMerged.reduce((n, o) => n + o.prs.length, 0)
+
 export default function App() {
   const root = useRef(null)
+  const [showAll, setShowAll] = useState(false)
+  const shown = showAll ? allTiles : allTiles.filter((t) => !HIDDEN.includes(t.name))
   const nameRef = useRef(null)
 
   // Size the name so it spans the full content width on one line.
@@ -353,43 +368,36 @@ export default function App() {
         <section id="work" className="wrap section">
           <h2 className="reveal">Work</h2>
           <div className="cases">
-            {projects.slice(0, 3).map((p) => <Case p={p} key={p.name} />)}
+            {featured.map((p) => <Case p={p} key={p.name} />)}
           </div>
           <div className="more reveal">
             <span className="label">More projects</span>
             <div className="tiles">
-              {projects.slice(3).map((p) => (
-                <a key={p.name} href={p.live || p.code} target="_blank" rel="noreferrer" className="tile">
-                  <div className="tile-img"><img src={p.img} alt="" loading="lazy" /></div>
+              {shown.map((t) => (
+                <a key={t.name} href={t.href} target="_blank" rel="noreferrer" className={`tile ${t.img ? '' : 'tile-text'}`}>
+                  {t.img && <div className="tile-img"><img src={t.img} alt="" loading="lazy" /></div>}
                   <div className="tile-body">
-                    <span className="tile-meta">{p.kind} · {p.year}</span>
-                    <strong>{p.name} <FiArrowUpRight aria-hidden /></strong>
-                    <span className="muted">{p.desc}</span>
-                  </div>
-                </a>
-              ))}
-              {more.map((m) => (
-                <a key={m.name} href={m.href} target="_blank" rel="noreferrer" className={`tile ${m.img ? '' : 'tile-text'}`}>
-                  {m.img && <div className="tile-img"><img src={m.img} alt="" loading="lazy" /></div>}
-                  <div className="tile-body">
-                    <span className="tile-meta">Also built</span>
-                    <strong>{m.name} <FiArrowUpRight aria-hidden /></strong>
-                    <span className="muted">{m.desc}</span>
+                    <span className="tile-meta">{t.meta}</span>
+                    <strong>{t.name} <FiArrowUpRight aria-hidden /></strong>
+                    <span className="muted">{t.desc}</span>
                   </div>
                 </a>
               ))}
             </div>
+            <button className="see-all" onClick={() => setShowAll(!showAll)} aria-expanded={showAll}>
+              {showAll ? 'Show fewer projects' : `See all ${allTiles.length} projects`}
+              <FiPlus aria-hidden />
+            </button>
           </div>
         </section>
 
         <section id="open-source" className="wrap section">
           <h2 className="reveal">Open source</h2>
           <p className="wins-count reveal">
-            <strong>{oss.reduce((n, o) => n + o.prs.filter((p) => p.state === 'merged').length, 0)}</strong> merged and{' '}
-            <strong>{oss.reduce((n, o) => n + o.prs.filter((p) => p.state === 'open').length, 0)}</strong> open pull requests across {oss.length} organizations.
+            <strong>{mergedCount}</strong> merged pull requests across {ossMerged.length} organizations.
           </p>
           <ul className="rows">
-            {oss.map((o) => (
+            {ossMerged.map((o) => (
               <li className="row reveal" key={o.org}>
                 <span className="when">{o.prs.length} PRs</span>
                 <div>

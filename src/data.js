@@ -148,7 +148,6 @@ export const more = [
   { name: 'ChatSnitch', img: '/work/chatsnitch.jpg',desc: 'Shows which of your Chrome extensions can read your ChatGPT, Claude and Gemini chats.', href: 'https://chatsnitch.vercel.app' },
   { name: 'Toss', img: '/work/toss.jpg',desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
   { name: 'Voiceback', desc: 'Mouth words without sound and your own voice comes out on the call. Runs on one laptop.', href: 'https://github.com/Swastikkkkk/voiceback' },
-  { name: 'SelfGraph', desc: 'Fork of HydraDB’s SDK that turns unstructured text into a versioned knowledge graph.', href: 'https://github.com/Swastikkkkk/selfgraph' },
   { name: 'DisasterAR', desc: 'Offline AR evacuation that routes around hazards.', href: 'https://github.com/Swastikkkkk/disasterevac' },
   { name: 'Guardian', desc: 'Safe-route engine that scores streets from map, weather and camera data.', href: 'https://github.com/Swastikkkkk/guardian-backend' },
 ]

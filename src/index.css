@@ -188,6 +188,8 @@ h2 {
 .tile-text .tile-body { padding: 24px 18px; }
 @media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .tiles { grid-template-columns: 1fr; } }
+.see-all { margin-top: 22px; display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border: 1px solid var(--ink); border-radius: 999px; background: transparent; color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.see-all:hover { background: var(--ink); color: var(--paper); }
 .oss-prs { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .oss-prs li { display: flex; align-items: baseline; gap: 10px; font-size: 14.5px; }
 .oss-prs a { color: var(--ink); display: inline-flex; align-items: center; gap: 3px; }
