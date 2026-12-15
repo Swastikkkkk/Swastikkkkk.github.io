@@ -338,7 +338,7 @@ export default function App() {
               </div>
             </div>
             <aside className="now hero-fade">
-              <div className="now-top"><span>Lately</span><span>Nov 2026</span></div>
+              <div className="now-top"><span>Lately</span><span>Dec 2026</span></div>
               <dl>
                 <div><dt>In college</dt><dd>Wrapping up my last year of CS at Manipal University Jaipur</dd></div>
                 <div><dt>After that</dt><dd>Heading back to JPMorgan Chase, this time full time as an SDE</dd></div>

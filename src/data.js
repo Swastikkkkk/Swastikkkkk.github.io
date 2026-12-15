@@ -68,7 +68,7 @@ export const projects = [
       'Three.js world with car physics, missions, a stunt park and a radio that writes its own music in the browser. A drawn loop is checked (closes up, no self-crossing, no corner too tight), then built into a real track with checkpoints and lap timing. Multiplayer rooms run on Cloudflare Durable Objects, up to 8 drivers, with a phone as the controller.',
     stack: ['Three.js', 'JavaScript', 'Cloudflare Workers', 'Supabase'],
     live: 'https://www.sketchracer.com',
-    code: 'https://github.com/Swastikkkkk/swastikk-drive',
+    code: 'https://github.com/Swastikkkkk/sketchracer',
   },
   {
     name: 'JalNetra',
@@ -101,11 +101,17 @@ export const projects = [
 ]
 
 export const more = [
+  { name: 'SelfGraph Finance', desc: 'Research SEC filings with a graph you can check. Every number links to the filing page it came from.', href: 'https://selfgraph-finance.vercel.app' },
+  { name: 'Rackr', desc: 'Chrome extension that finds the cheapest flights and biggest sale discounts from plain-language asks.', href: 'https://github.com/Swastikkkkk/rackr' },
+  { name: 'Toss', desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
+  { name: 'Voiceback', desc: 'Mouth words without sound and your own voice comes out on the call. Runs on one laptop.', href: 'https://github.com/Swastikkkkk/voiceback' },
+  { name: 'SelfGraph', desc: 'Fork of HydraDB’s SDK that turns unstructured text into a versioned knowledge graph.', href: 'https://github.com/Swastikkkkk/selfgraph' },
   { name: 'DisasterAR', desc: 'Offline AR evacuation that routes around hazards.', href: 'https://github.com/Swastikkkkk/disasterevac' },
   { name: 'Guardian', desc: 'Safe-route engine that scores streets from map, weather and camera data.', href: 'https://github.com/Swastikkkkk/guardian-backend' },
 ]
 
-export const journey = [  { year: '2023–2027', title: 'Manipal University Jaipur', detail: 'Computer Science · B.Tech · CGPA 9+', type: 'university' },
+export const journey = [
+  { year: '2023–2027', title: 'Manipal University Jaipur', detail: 'Computer Science · B.Tech · CGPA 9+', type: 'university' },
   { year: 'Summer 2024', title: 'NetNivaran', detail: 'Web Development Intern', type: 'work' },
   { year: 'Summer 2025', title: 'KPMG', detail: 'Academic Intern · Analytics', type: 'work' },
   { year: 'Summer 2026', title: 'JPMorgan Chase', detail: 'Software Development Intern · iOS Payments', type: 'work' },
