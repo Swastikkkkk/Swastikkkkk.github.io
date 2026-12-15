@@ -369,7 +369,8 @@ export default function App() {
                 </a>
               ))}
               {more.map((m) => (
-                <a key={m.name} href={m.href} target="_blank" rel="noreferrer" className="tile tile-text">
+                <a key={m.name} href={m.href} target="_blank" rel="noreferrer" className={`tile ${m.img ? '' : 'tile-text'}`}>
+                  {m.img && <div className="tile-img"><img src={m.img} alt="" loading="lazy" /></div>}
                   <div className="tile-body">
                     <span className="tile-meta">Also built</span>
                     <strong>{m.name} <FiArrowUpRight aria-hidden /></strong>
