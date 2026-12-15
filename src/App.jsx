@@ -5,7 +5,7 @@ import { MotionPathPlugin } from 'gsap/MotionPathPlugin'
 import { useGSAP } from '@gsap/react'
 import { FiArrowUpRight, FiPlus, FiMinus, FiMail } from 'react-icons/fi'
 import { FaGithub, FaLinkedinIn, FaXTwitter } from 'react-icons/fa6'
-import { links, projects, more, experience, journey, wins, winsCount } from './data'
+import { links, projects, more, experience, journey, wins, winsCount, oss } from './data'
 
 
 gsap.registerPlugin(ScrollTrigger, MotionPathPlugin, useGSAP)
@@ -366,6 +366,33 @@ export default function App() {
               ))}
             </div>
           </div>
+        </section>
+
+        <section id="open-source" className="wrap section">
+          <h2 className="reveal">Open source</h2>
+          <p className="wins-count reveal">
+            <strong>{oss.reduce((n, o) => n + o.prs.filter((p) => p.state === 'merged').length, 0)}</strong> merged and{' '}
+            <strong>{oss.reduce((n, o) => n + o.prs.filter((p) => p.state === 'open').length, 0)}</strong> open pull requests across {oss.length} organizations.
+          </p>
+          <ul className="rows">
+            {oss.map((o) => (
+              <li className="row reveal" key={o.org}>
+                <span className="when">{o.prs.length} PRs</span>
+                <div>
+                  <strong>{o.org}</strong>
+                  <span className="muted">{o.note}</span>
+                </div>
+                <ul className="oss-prs">
+                  {o.prs.map((pr) => (
+                    <li key={pr.url}>
+                      <span className={`oss-state oss-${pr.state}`}>{pr.state}</span>
+                      <a href={pr.url} target="_blank" rel="noreferrer">{pr.title} <FiArrowUpRight aria-hidden /></a>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section id="experience" className="wrap section">

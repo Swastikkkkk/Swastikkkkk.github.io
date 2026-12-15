@@ -1,3 +1,46 @@
+// Open source PRs, grouped by org. state: 'merged' | 'open' | 'closed'
+export const oss = [
+  { org: 'Apache Hudi (hudi-rs)', note: 'GSoC 2027 secondary target', prs: [
+    { title: 'fix(core): reject single-value filters without exactly one value', url: 'https://github.com/apache/hudi-rs/pull/1194', state: 'merged' },
+    { title: 'perf(core): filter HFile records by key in place in decode_window', url: 'https://github.com/apache/hudi-rs/pull/1205', state: 'merged' },
+    { title: 'build(core): build hudi-core at the default recursion limit', url: 'https://github.com/apache/hudi-rs/pull/1206', state: 'merged' },
+  ]},
+  { org: 'Sugar Labs', note: 'GSoC 2027 main target (GTK4 port)', prs: [
+    { title: 'Fix ConnectionWatcher’s D-Bus error handler signature (sugar)', url: 'https://github.com/sugarlabs/sugar/pull/1146', state: 'merged' },
+    { title: 'Fix opening a link from the terminal (terminal-activity)', url: 'https://github.com/sugarlabs/terminal-activity/pull/62', state: 'merged' },
+    { title: 'Fix conversion and saving on Python 3.12 (convert)', url: 'https://github.com/sugarlabs/convert/pull/36', state: 'open' },
+    { title: 'Fix editing chart values on Python 3.12 (AnalyzeJournal)', url: 'https://github.com/sugarlabs/AnalyzeJournal/pull/15', state: 'open' },
+    { title: 'Fix shared games and robot turns crashing with NameError (paths)', url: 'https://github.com/sugarlabs/paths/pull/11', state: 'open' },
+    { title: 'Import GLib for the school server cookie (browse-activity)', url: 'https://github.com/sugarlabs/browse-activity/pull/142', state: 'open' },
+    { title: 'speech: fix say_selected_text crashing with NameError (GTK4 toolkit)', url: 'https://github.com/sugarlabs/sugar-toolkit-gtk4/pull/43', state: 'open' },
+  ]},
+  { org: 'OpenTelemetry', note: 'Go SDK, contrib, eBPF instrumentation', prs: [
+    { title: 'sdk/resource: document detector order and the attributes options', url: 'https://github.com/open-telemetry/opentelemetry-go/pull/9743', state: 'merged' },
+    { title: 'Add READMEs for bridges, processors and propagators modules', url: 'https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10527', state: 'merged' },
+    { title: 'Add READMEs for instrumentation, detector and exporter modules', url: 'https://github.com/open-telemetry/opentelemetry-go-contrib/pull/10528', state: 'merged' },
+    { title: 'Document GlobAttr construction, unset state and text parsing', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4472', state: 'merged' },
+    { title: 'Document RegexpAttr construction, unset state and text parsing', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4473', state: 'merged' },
+    { title: 'Fix Kafka parser source links', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4469', state: 'merged' },
+    { title: 'Close the JSON code block in the VS Code guide', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4470', state: 'merged' },
+    { title: 'Use the right pprof query parameters in the profiling guide', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4471', state: 'merged' },
+  ]},
+  { org: 'CHAOSS GrimoireLab', note: 'GSoC org, perceval and sortinghat', prs: [
+    { title: 'Add type hints to the perceval core modules', url: 'https://github.com/chaoss/grimoirelab-perceval/pull/927', state: 'open' },
+    { title: 'Add type hints to sortinghat errors, utils and client', url: 'https://github.com/chaoss/grimoirelab-sortinghat/pull/1131', state: 'open' },
+  ]},
+  { org: 'Apache (other)', note: 'Apache infrastructure and projects', prs: [
+    { title: 'Fix X-Fetch-Since backlog requests disconnecting the subscriber (pypubsub)', url: 'https://github.com/apache/infrastructure-pypubsub/pull/10', state: 'open' },
+    { title: 'Keep the port in the OAuth redirect URL (selfserve-portal)', url: 'https://github.com/apache/infrastructure-selfserve-portal/pull/60', state: 'open' },
+    { title: 'Report the Foal version 0.1.0 in the web UI (ponymail-foal)', url: 'https://github.com/apache/ponymail-foal/pull/366', state: 'open' },
+    { title: 'Open the policy in Data Compliance from a policy chip (Gravitino)', url: 'https://github.com/apache/gravitino/pull/15665', state: 'open' },
+  ]},
+  { org: 'AOSSIE and others', note: 'DebateAI, ThruBox, bartrs', prs: [
+    { title: 'Send signed-out users from matchmaking to /auth (DebateAI)', url: 'https://github.com/AOSSIE-Org/DebateAI/pull/840', state: 'open' },
+    { title: 'Clamp negative Retry-After to 0 (ThruBox-Client)', url: 'https://github.com/AOSSIE-Org/ThruBox-Client/pull/94', state: 'open' },
+    { title: 'Tidy linear response leaf fitting, fix constant-x intercept (bartrs)', url: 'https://github.com/pymc-devs/bartrs/pull/31', state: 'open' },
+  ]},
+]
+
 export const links = {
   email: 'swastikdutt@gmail.com',
   github: 'https://github.com/Swastikkkkk',
