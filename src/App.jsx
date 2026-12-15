@@ -353,15 +353,28 @@ export default function App() {
         <section id="work" className="wrap section">
           <h2 className="reveal">Work</h2>
           <div className="cases">
-            {projects.map((p) => <Case p={p} key={p.name} />)}
+            {projects.slice(0, 3).map((p) => <Case p={p} key={p.name} />)}
           </div>
           <div className="more reveal">
-            <span className="label">Also built</span>
-            <div className="more-grid">
+            <span className="label">More projects</span>
+            <div className="tiles">
+              {projects.slice(3).map((p) => (
+                <a key={p.name} href={p.live || p.code} target="_blank" rel="noreferrer" className="tile">
+                  <div className="tile-img"><img src={p.img} alt="" loading="lazy" /></div>
+                  <div className="tile-body">
+                    <span className="tile-meta">{p.kind} · {p.year}</span>
+                    <strong>{p.name} <FiArrowUpRight aria-hidden /></strong>
+                    <span className="muted">{p.desc}</span>
+                  </div>
+                </a>
+              ))}
               {more.map((m) => (
-                <a key={m.name} href={m.href} target="_blank" rel="noreferrer" className="more-item">
-                  <strong>{m.name} <FiArrowUpRight /></strong>
-                  <span className="muted">{m.desc}</span>
+                <a key={m.name} href={m.href} target="_blank" rel="noreferrer" className="tile tile-text">
+                  <div className="tile-body">
+                    <span className="tile-meta">Also built</span>
+                    <strong>{m.name} <FiArrowUpRight aria-hidden /></strong>
+                    <span className="muted">{m.desc}</span>
+                  </div>
                 </a>
               ))}
             </div>
