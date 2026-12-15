@@ -145,7 +145,7 @@ export const projects = [
 
 export const more = [
   { name: 'SelfGraph Finance', desc: 'Research SEC filings with a graph you can check. Every number links to the filing page it came from.', href: 'https://selfgraph-finance.vercel.app' },
-  { name: 'Rackr', desc: 'Chrome extension that finds the cheapest flights and biggest sale discounts from plain-language asks.', href: 'https://github.com/Swastikkkkk/rackr' },
+  { name: 'Rackr', desc: 'Chrome extension that finds the cheapest flights and biggest sale discounts from plain-language asks.', href: 'https://rackr-flights.vercel.app/' },
   { name: 'Toss', desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
   { name: 'Voiceback', desc: 'Mouth words without sound and your own voice comes out on the call. Runs on one laptop.', href: 'https://github.com/Swastikkkkk/voiceback' },
   { name: 'SelfGraph', desc: 'Fork of HydraDB’s SDK that turns unstructured text into a versioned knowledge graph.', href: 'https://github.com/Swastikkkkk/selfgraph' },
