@@ -399,7 +399,7 @@ export default function App() {
           <ul className="rows">
             {ossMerged.map((o) => (
               <li className="row reveal" key={o.org}>
-                <span className="when">{o.prs.length} PRs</span>
+                <span className="when">{o.prs.length} {o.prs.length === 1 ? 'PR' : 'PRs'}</span>
                 <div>
                   <strong>{o.org}</strong>
                   <span className="muted">{o.note}</span>

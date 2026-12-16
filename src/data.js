@@ -24,9 +24,12 @@ export const oss = [
     { title: 'Close the JSON code block in the VS Code guide', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4470', state: 'merged' },
     { title: 'Use the right pprof query parameters in the profiling guide', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4471', state: 'merged' },
   ]},
+  { org: 'HydraDB (selfgraph)', note: 'Built during the HydraDB Prove It hackathon', prs: [
+    { title: 'Add tenant and sub_tenant options to HydraDBStore', url: 'https://github.com/hydra-db/selfgraph/pull/1703', state: 'merged' },
+  ]},
   { org: 'CHAOSS GrimoireLab', note: 'GSoC org, perceval and sortinghat', prs: [
     { title: 'Add type hints to the perceval core modules', url: 'https://github.com/chaoss/grimoirelab-perceval/pull/927', state: 'open' },
-    { title: 'Add type hints to sortinghat errors, utils and client', url: 'https://github.com/chaoss/grimoirelab-sortinghat/pull/1131', state: 'open' },
+    { title: 'Add type hints to sortinghat errors, utils and client', url: 'https://github.com/chaoss/grimoirelab-sortinghat/pull/1131', state: 'merged' },
   ]},
   { org: 'Apache (other)', note: 'Apache infrastructure and projects', prs: [
     { title: 'Fix X-Fetch-Since backlog requests disconnecting the subscriber (pypubsub)', url: 'https://github.com/apache/infrastructure-pypubsub/pull/10', state: 'open' },
