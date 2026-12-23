@@ -62,29 +62,27 @@ export const stats = [
 export const projects = [
   {
     name: 'NoBars',
-    kind: 'iOS',
+    kind: 'iOS and Android',
     year: '2026',
     built: { label: 'Zomato × Eternal Hackathon', note: 'Started at the hackathon, kept building after' },
-    motif: 'mesh',
     img: '/work/nobars.jpg',
-    desc: 'Offline mesh for iPhone. Messages, live location, SOS and voice or video calls hop from phone to phone with no internet and no server.',
+    desc: 'Offline mesh for phones. Messages, live location, SOS and voice or video calls hop from phone to phone with no internet and no server.',
     engineering:
-      'Phones find each other over Bluetooth and peer-to-peer Wi-Fi with MultipeerConnectivity. Every packet carries a TTL and is re-broadcast to neighbours, with a seen-packet cache to drop loops, so messages reach people far outside the sender’s range. Messages sent with nobody nearby are stored and forwarded when a peer shows up.',
+      'Phones find each other over Bluetooth and peer-to-peer Wi-Fi. Every packet carries a TTL and is re-broadcast to neighbours, with a seen-packet cache to drop loops, so messages reach people far outside the sender’s range. Messages sent with nobody nearby are stored and forwarded when a peer shows up, and everything is sealed with the group code.',
     stack: ['Swift', 'SwiftUI', 'MultipeerConnectivity', 'Live Activities'],
     live: 'https://swastikkkkk.github.io/NoBars/',
     code: 'https://github.com/Swastikkkkk/NoBars',
   },
   {
-    name: 'ExplAInr',
+    name: 'Xplainr',
     kind: 'Ed-tech',
     year: '2025',
-    built: { label: 'CodeClash 2.0 at Google Office, Gurugram', note: 'First place, 1,000+ teams', href: 'https://unstop.com/hackathons/codeclash-20-guru-gobind-singh-indraprastha-university-ggsipu-delhi-1492599' },
-    motif: 'wave',
-    img: '/work/lerno.jpg',
-    desc: 'Type a concept and get a short animated explainer back, with a chat tutor next to the video for follow-up questions.',
+    built: { label: 'CodeClash 2.0 at Google, Gurugram', note: 'First place, 1,000+ teams', href: 'https://unstop.com/hackathons/codeclash-20-guru-gobind-singh-indraprastha-university-ggsipu-delhi-1492599' },
+    img: '/work/xplainr.jpg',
+    desc: 'Type a concept, a LeetCode problem or a whole syllabus and get back a narrated, animated lesson with worked examples.',
     engineering:
-      'An LLM plans the lesson as a storyboard, then writes narration and a deliberately simple Manim scene for each frame so it renders reliably. It runs on a free, keyless model by default, so no paid API is needed. FastAPI renders the scenes to video and uploads them to Firebase Storage.',
-    stack: ['React', 'FastAPI', 'Manim', 'Pollinations', 'Firebase'],
+      'An LLM plans the lesson as a storyboard, then writes narration and a deliberately simple Manim scene for each step so it renders reliably. The voice is recorded first and every animation step lands on its sentence. It runs on free open models, so no paid API is needed, and scene one plays while the rest render.',
+    stack: ['React', 'FastAPI', 'Manim', 'Firebase'],
     live: 'https://lerno-peach.vercel.app',
     code: 'https://github.com/Swastikkkkk/lerno',
   },
@@ -93,7 +91,6 @@ export const projects = [
     kind: 'AI platform',
     year: '2026',
     built: { label: 'IIC 2.0 National Hackathon' },
-    motif: 'score',
     img: '/work/prepninja.jpg',
     desc: 'Proctored AI mock interviews, coding rounds with a sandboxed code runner, and an ATS resume check, in one place.',
     engineering:
@@ -107,7 +104,6 @@ export const projects = [
     kind: 'Browser game',
     year: '2026',
     built: { label: 'Side project', note: 'Raced daily with friends' },
-    motif: 'track',
     img: '/work/sketchracer.jpg',
     desc: 'An open-world driving game that runs in the browser. Draw any track with your finger and race it, or drive real F1 circuits at full scale.',
     engineering:
@@ -121,7 +117,6 @@ export const projects = [
     kind: 'Disaster response',
     year: '2026',
     built: { label: 'Environmental Hacks by WeMakeDevs × AWS', href: 'https://www.wemakedevs.org/aws/env' },
-    motif: 'river',
     img: '/work/jalnetra.jpg',
     desc: 'Flood early warning for Indian rivers. Predicts which villages the water reaches and calls the village head in Hindi, after a person approves.',
     engineering:
@@ -131,25 +126,23 @@ export const projects = [
     code: 'https://github.com/Swastikkkkk/jalnetra',
   },
   {
-    name: 'Rackr',
+    name: 'ChatSnitch',
     kind: 'Chrome extension',
     year: '2026',
-    built: { label: 'Side project', note: 'Started as H&M sale filters, now flights only' },
-    motif: 'wave',
-    img: '/work/rackr.jpg',
-    desc: 'Ask for the cheapest flight in plain words, by typing or by voice. Rackr checks every day across the months you pick and lists the cheapest dates.',
+    built: { label: 'Build-in-public series', note: 'Shipped in a day, launched on X and Reddit' },
+    img: '/work/chatsnitch.jpg',
+    desc: 'Shows which of your Chrome extensions can read your ChatGPT, Claude and Gemini chats, and lets you switch off the ones you don’t trust.',
     engineering:
-      'A Manifest V3 extension with a month-by-month price strip. Searches are parsed from plain language (“Delhi se Goa sabse sasta”) into routes, date ranges and price limits, then each day is checked and the cheapest dates are listed. Tapping a date opens Skyscanner’s live search for it. Presets are saved locally, and nothing is sent to a server.',
-    stack: ['Manifest V3', 'JavaScript', 'Skyscanner'],
-    live: 'https://rackr-flights.vercel.app/',
-    code: 'https://github.com/Swastikkkkk/rackr',
+      'A Manifest V3 extension with a single permission, management. It reads each extension’s site access, content scripts and Chrome’s own install warnings, then sorts them into high risk, check this or low, with the reasons listed. It has no site access and its security policy blocks all network calls, so nothing leaves the browser.',
+    stack: ['Manifest V3', 'JavaScript', 'Chrome APIs'],
+    live: 'https://chatsnitch.vercel.app',
   },
 ]
 
 export const more = [
-  { name: 'SelfGraph Finance', img: '/work/selfgraph-finance.jpg',desc: 'Research SEC filings with a graph you can check. Every number links to the filing page it came from.', href: 'https://selfgraph-finance.vercel.app' },
-  { name: 'ChatSnitch', img: '/work/chatsnitch.jpg',desc: 'Shows which of your Chrome extensions can read your ChatGPT, Claude and Gemini chats.', href: 'https://chatsnitch.vercel.app' },
-  { name: 'Toss', img: '/work/toss.jpg',desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
+  { name: 'Rackr', img: '/work/rackr.jpg', desc: 'Ask for the cheapest flight in plain words, by typing or by voice. Checks every day across the months you pick.', href: 'https://rackr-flights.vercel.app/' },
+  { name: 'SelfGraph Finance', img: '/work/selfgraph-finance.jpg', desc: 'Research SEC filings with a graph you can check. Every number links to the filing page it came from.', href: 'https://selfgraph-finance.vercel.app' },
+  { name: 'Toss', img: '/work/toss.jpg', desc: 'Highlight text on your laptop, hold a key, and it lands on your phone. No app, no account.', href: 'https://toss-flame.vercel.app' },
   { name: 'Voiceback', desc: 'Mouth words without sound and your own voice comes out on the call. Runs on one laptop.', href: 'https://github.com/Swastikkkkk/voiceback' },
   { name: 'DisasterAR', desc: 'Offline AR evacuation that routes around hazards.', href: 'https://github.com/Swastikkkkk/disasterevac' },
 ]
@@ -180,7 +173,7 @@ export const wins = [
   {
     year: '2025',
     what: 'Google Codeclash 2.0',
-    built: 'ExplAInr',
+    built: 'Xplainr',
     note: 'Turns any concept into a narrated, animated lesson. First place at Google Gurugram, ahead of 1,000+ teams.',
   },
   {

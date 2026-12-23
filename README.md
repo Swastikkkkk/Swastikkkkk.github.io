@@ -1,8 +1,8 @@
 # swastikkkkk.github.io
 
-My portfolio, live at **[swastikkkkk.github.io](https://swastikkkkk.github.io)**. One vertical page: work, experience, wins and contact.
+My portfolio, live at **[swastikkkkk.github.io](https://swastikkkkk.github.io)**. One vertical page: work, open source, experience, wins and contact.
 
-Built with React, Vite and GSAP. Every project, role and link lives in `src/data.js`, so updating the site means editing one file.
+Built with React, Vite and GSAP (ScrollTrigger and SplitText) on a plain black, Apple-style layout. Every project, role and link lives in `src/data.js`, so updating the site means editing one file.
 
 ## Run it
 
