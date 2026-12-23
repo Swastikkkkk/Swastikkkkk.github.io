@@ -87,7 +87,7 @@ h1 {
   margin-top: 26px;
   font-size: clamp(46px, 7.6vw, 100px); font-weight: 600; line-height: 0.98; letter-spacing: -0.045em;
 }
-h1 .line { display: block; }
+h1 .line { display: block; text-wrap: balance; }
 .dim { color: #86868b; }
 .lead { margin-top: 28px; max-width: 560px; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.5; color: var(--sub); letter-spacing: -0.01em; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }

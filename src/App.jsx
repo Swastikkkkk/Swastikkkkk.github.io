@@ -227,12 +227,14 @@ export default function App() {
     mm.add('(prefers-reduced-motion: no-preference)', () => {
       const splits = []
       let alive = true
+      const pad = (sp) => { if (sp.masks?.length) gsap.set(sp.masks, { paddingBottom: '0.14em', marginBottom: '-0.14em' }) }
       const intro = () => {
         if (!alive) return
         gsap.set('.hero h1', { autoAlpha: 1 })
         const tl = gsap.timeline()
         gsap.utils.toArray('.hero h1 .line').forEach((line, i) => {
           const s = SplitText.create(line, { type: 'words', mask: 'words' })
+          pad(s)
           splits.push(s)
           tl.from(s.words, { yPercent: 110, duration: 1.1, ease: 'power4.out', stagger: 0.06 }, i * 0.12)
         })
@@ -243,6 +245,7 @@ export default function App() {
 
       gsap.utils.toArray('.sec-head').forEach((el) => {
         const s = SplitText.create(el.querySelector('h2'), { type: 'words', mask: 'words' })
+        pad(s)
         splits.push(s)
         const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: 'top 86%', once: true } })
         tl.from(s.words, { yPercent: 110, duration: 0.9, ease: 'power4.out', stagger: 0.05 })
