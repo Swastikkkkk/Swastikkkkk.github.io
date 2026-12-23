@@ -75,7 +75,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* hero */
 .hero { padding: 96px 0 0; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 56px; align-items: end; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 56px; align-items: start; margin-top: 4px; }
 .eyebrow {
   display: inline-flex; align-items: center; gap: 10px;
   padding: 6px 14px 6px 12px; border-radius: 999px; border: 1px solid var(--line-2);
@@ -85,7 +85,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 h1 {
   visibility: hidden;
   margin-top: 26px;
-  font-size: clamp(44px, 8vw, 108px); font-weight: 600; line-height: 0.98; letter-spacing: -0.045em;
+  font-size: clamp(46px, 7.6vw, 100px); font-weight: 600; line-height: 0.98; letter-spacing: -0.045em;
 }
 h1 .line { display: block; }
 .dim { color: #86868b; }
@@ -95,7 +95,7 @@ h1 .line { display: block; }
 .socials a { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; color: var(--sub); transition: color 0.2s; }
 .socials a:hover { color: var(--text); }
 
-.lately { border: 1px solid var(--line); border-radius: 18px; background: var(--card); overflow: hidden; }
+.lately { margin-top: 30px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); overflow: hidden; }
 .lately-top {
   display: flex; justify-content: space-between; padding: 14px 18px; border-bottom: 1px solid var(--line);
   font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--faint);
@@ -129,6 +129,7 @@ h1 .line { display: block; }
 /* projects */
 .projects { display: flex; flex-direction: column; gap: 120px; }
 .project { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 56px; align-items: center; }
+.project:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
 .project:nth-child(even) .frame { order: 2; }
 
 .frame {
@@ -255,7 +256,7 @@ h1 .line { display: block; }
 @media (max-width: 980px) {
   .hero-grid { grid-template-columns: 1fr; gap: 48px; align-items: start; }
   .lately { max-width: 520px; }
-  .project { grid-template-columns: 1fr; gap: 32px; }
+  .project, .project:nth-child(even) { grid-template-columns: 1fr; gap: 32px; }
   .project:nth-child(even) .frame { order: 0; }
   .tiles { grid-template-columns: repeat(2, 1fr); }
   .stats { grid-template-columns: repeat(2, 1fr); }

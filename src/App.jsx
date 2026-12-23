@@ -271,16 +271,16 @@ export default function App() {
 
       <main id="top">
         <section className="hero wrap">
+          <p className="eyebrow hero-fade">
+            <span className="live-dot" aria-hidden />
+            Incoming SDE at JPMorgan Chase
+          </p>
+          <h1>
+            <span className="line">Swastik Dutt.</span>
+            <span className="line dim">I build end to end.</span>
+          </h1>
           <div className="hero-grid">
             <div>
-              <p className="eyebrow hero-fade">
-                <span className="live-dot" aria-hidden />
-                Incoming SDE at JPMorgan Chase
-              </p>
-              <h1>
-                <span className="line">Swastik Dutt.</span>
-                <span className="line dim">I build end to end.</span>
-              </h1>
               <p className="lead hero-fade">
                 Web apps, the services behind them, iOS apps, and the AI that makes them useful.
                 Final-year CS at Manipal University Jaipur, with {winsCount} hackathon wins.
