@@ -4,6 +4,8 @@ export const oss = [
     { title: 'fix(core): reject single-value filters without exactly one value', url: 'https://github.com/apache/hudi-rs/pull/1194', state: 'merged' },
     { title: 'perf(core): filter HFile records by key in place in decode_window', url: 'https://github.com/apache/hudi-rs/pull/1205', state: 'merged' },
     { title: 'build(core): build hudi-core at the default recursion limit', url: 'https://github.com/apache/hudi-rs/pull/1206', state: 'merged' },
+    { title: 'fix(core): key copy-on-write merges by record key fields without meta fields', url: 'https://github.com/apache/hudi-rs/pull/1447', state: 'merged' },
+    { title: 'fix(core): create a file group reader on a table with no commits', url: 'https://github.com/apache/hudi-rs/pull/1448', state: 'merged' },
   ]},
   { org: 'Sugar Labs', note: 'GSoC 2027 main target (GTK4 port)', prs: [
     { title: 'Fix ConnectionWatcher’s D-Bus error handler signature (sugar)', url: 'https://github.com/sugarlabs/sugar/pull/1146', state: 'merged' },
@@ -24,11 +26,15 @@ export const oss = [
     { title: 'Close the JSON code block in the VS Code guide', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4470', state: 'merged' },
     { title: 'Use the right pprof query parameters in the profiling guide', url: 'https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/pull/4471', state: 'merged' },
   ]},
+  { org: 'Jenkins', note: 'artifactdeployer plugin', prs: [
+    { title: 'Check includes and excludes inside the Basedir field', url: 'https://github.com/jenkinsci/artifactdeployer-plugin/pull/224', state: 'merged' },
+    { title: 'Warn about remote artifacts left when the build has no workspace', url: 'https://github.com/jenkinsci/artifactdeployer-plugin/pull/226', state: 'merged' },
+  ]},
   { org: 'HydraDB (selfgraph)', note: 'Built during the HydraDB Prove It hackathon', prs: [
     { title: 'Add tenant and sub_tenant options to HydraDBStore', url: 'https://github.com/hydra-db/selfgraph/pull/1703', state: 'merged' },
   ]},
   { org: 'CHAOSS GrimoireLab', note: 'GSoC org, perceval and sortinghat', prs: [
-    { title: 'Add type hints to the perceval core modules', url: 'https://github.com/chaoss/grimoirelab-perceval/pull/927', state: 'open' },
+    { title: 'Add type hints to the perceval core modules', url: 'https://github.com/chaoss/grimoirelab-perceval/pull/927', state: 'merged' },
     { title: 'Add type hints to sortinghat errors, utils and client', url: 'https://github.com/chaoss/grimoirelab-sortinghat/pull/1131', state: 'merged' },
   ]},
   { org: 'Apache (other)', note: 'Apache infrastructure and projects', prs: [
@@ -82,7 +88,7 @@ export const projects = [
     desc: 'Type a concept, a LeetCode problem or a whole syllabus and get back a narrated, animated lesson with worked examples.',
     engineering:
       'An LLM plans the lesson as a storyboard, then writes narration and a deliberately simple Manim scene for each step so it renders reliably. The voice is recorded first and every animation step lands on its sentence. It runs on free open models, so no paid API is needed, and scene one plays while the rest render.',
-    stack: ['React', 'FastAPI', 'Manim', 'Firebase'],
+    stack: ['React', 'FastAPI', 'Manim', 'Supabase'],
     live: 'https://lerno-peach.vercel.app',
     code: 'https://github.com/Swastikkkkk/lerno',
   },
